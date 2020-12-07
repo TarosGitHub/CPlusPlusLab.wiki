@@ -1,1 +1,1 @@
-fff
+- [Grammar](https://github.com/TarosGitHub/CPlusPlusLab/wiki/Grammar)
